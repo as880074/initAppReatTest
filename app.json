@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "initAppReatTest",
-    "slug": "initAppReatTest",
+    "name": "initAppReactTest",
+    "slug": "initAppReactTest",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "initappreattest",
+    "scheme": "initappreacttest",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
